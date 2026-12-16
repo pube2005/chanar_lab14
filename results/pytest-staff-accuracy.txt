@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/pvrew/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/pvrew/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 37 items
+
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [  2%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [  5%]
+test_check_staff.py::test_u2_same_id_different_person PASSED             [  8%]
+test_check_staff.py::test_u2_same_person_different_record PASSED         [ 10%]
+test_check_staff.py::test_c1_missing_required_field PASSED               [ 13%]
+test_check_staff.py::test_c2_placeholder_value PASSED                    [ 16%]
+test_check_staff.py::test_c2_typo_placeholder PASSED                     [ 18%]
+test_check_staff.py::test_completeness_clean_row PASSED                  [ 21%]
+test_check_staff.py::test_completeness_optional_empty PASSED             [ 24%]
+test_check_staff.py::test_completeness_whitespace PASSED                 [ 27%]
+test_check_staff.py::test_v1_invalid_staff_id PASSED                     [ 29%]
+test_check_staff.py::test_v2_invalid_email PASSED                        [ 32%]
+test_check_staff.py::test_v2_multiple_emails PASSED                      [ 35%]
+test_check_staff.py::test_v3_invalid_phone PASSED                        [ 37%]
+test_check_staff.py::test_v4_invalid_room PASSED                         [ 40%]
+test_check_staff.py::test_v5_invalid_date_format PASSED                  [ 43%]
+test_check_staff.py::test_v5_future_hire_date PASSED                     [ 45%]
+test_check_staff.py::test_v5_impossible_date PASSED                      [ 48%]
+test_check_staff.py::test_v6_invalid_updated_at PASSED                   [ 51%]
+test_check_staff.py::test_validity_clean_row PASSED                      [ 54%]
+test_check_staff.py::test_validity_valid_room_suffix PASSED              [ 56%]
+test_check_staff.py::test_validity_missing_values_not_counted_twice PASSED [ 59%]
+test_check_staff.py::test_validity_hire_date_boundary PASSED             [ 62%]
+test_check_staff.py::test_s1_latin_letter_in_name PASSED                 [ 64%]
+test_check_staff.py::test_s2_trailing_whitespace PASSED                  [ 67%]
+test_check_staff.py::test_s2_internal_whitespace PASSED                  [ 70%]
+test_check_staff.py::test_s3_invalid_job_title PASSED                    [ 72%]
+test_check_staff.py::test_s4_invalid_education PASSED                    [ 75%]
+test_check_staff.py::test_consistency_clean_row PASSED                   [ 78%]
+test_check_staff.py::test_consistency_hyphenated_name PASSED             [ 81%]
+test_check_staff.py::test_consistency_missing_values PASSED              [ 83%]
+test_check_staff.py::test_a1_unknown_unit_id PASSED                      [ 86%]
+test_check_staff.py::test_a2_wrong_unit_name PASSED                      [ 89%]
+test_check_staff.py::test_accuracy_clean_row PASSED                      [ 91%]
+test_check_staff.py::test_accuracy_missing_unit_id PASSED                [ 94%]
+test_check_staff.py::test_accuracy_missing_unit_name PASSED              [ 97%]
+test_check_staff.py::test_accuracy_exact_name_match PASSED               [100%]
+
+============================== 37 passed in 0.04s ==============================

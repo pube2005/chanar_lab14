@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/pvrew/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/pvrew/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 10 items
+
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 10%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 20%]
+test_check_staff.py::test_u2_same_id_different_person PASSED             [ 30%]
+test_check_staff.py::test_u2_same_person_different_record PASSED         [ 40%]
+test_check_staff.py::test_c1_missing_required_field PASSED               [ 50%]
+test_check_staff.py::test_c2_placeholder_value PASSED                    [ 60%]
+test_check_staff.py::test_c2_typo_placeholder PASSED                     [ 70%]
+test_check_staff.py::test_completeness_clean_row PASSED                  [ 80%]
+test_check_staff.py::test_completeness_optional_empty PASSED             [ 90%]
+test_check_staff.py::test_completeness_whitespace PASSED                 [100%]
+
+============================== 10 passed in 0.02s ==============================

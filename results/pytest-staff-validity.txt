@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/pvrew/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/pvrew/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 23 items
+
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [  4%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [  8%]
+test_check_staff.py::test_u2_same_id_different_person PASSED             [ 13%]
+test_check_staff.py::test_u2_same_person_different_record PASSED         [ 17%]
+test_check_staff.py::test_c1_missing_required_field PASSED               [ 21%]
+test_check_staff.py::test_c2_placeholder_value PASSED                    [ 26%]
+test_check_staff.py::test_c2_typo_placeholder PASSED                     [ 30%]
+test_check_staff.py::test_completeness_clean_row PASSED                  [ 34%]
+test_check_staff.py::test_completeness_optional_empty PASSED             [ 39%]
+test_check_staff.py::test_completeness_whitespace PASSED                 [ 43%]
+test_check_staff.py::test_v1_invalid_staff_id PASSED                     [ 47%]
+test_check_staff.py::test_v2_invalid_email PASSED                        [ 52%]
+test_check_staff.py::test_v2_multiple_emails PASSED                      [ 56%]
+test_check_staff.py::test_v3_invalid_phone PASSED                        [ 60%]
+test_check_staff.py::test_v4_invalid_room PASSED                         [ 65%]
+test_check_staff.py::test_v5_invalid_date_format PASSED                  [ 69%]
+test_check_staff.py::test_v5_future_hire_date PASSED                     [ 73%]
+test_check_staff.py::test_v5_impossible_date PASSED                      [ 78%]
+test_check_staff.py::test_v6_invalid_updated_at PASSED                   [ 82%]
+test_check_staff.py::test_validity_clean_row PASSED                      [ 86%]
+test_check_staff.py::test_validity_valid_room_suffix PASSED              [ 91%]
+test_check_staff.py::test_validity_missing_values_not_counted_twice PASSED [ 95%]
+test_check_staff.py::test_validity_hire_date_boundary PASSED             [100%]
+
+============================== 23 passed in 0.03s ==============================

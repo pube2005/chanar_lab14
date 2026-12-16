@@ -1,0 +1,33 @@
+
+== Uniqueness ==
+  Мөр 104: U1 яг ижил мөр
+  Мөр 117: U2 staff_id зөрчил
+  Мөр 144: U2 staff_id зөрчил
+  Мөр 165: U1 яг ижил мөр
+  Мөр 227: U1 яг ижил мөр
+  Мөр 238: U2 staff_id зөрчил
+  Мөр 241: U2 staff_id зөрчил
+  Мөр 242: U1 яг ижил мөр
+  Мөр 275: U1 яг ижил мөр
+  Мөр 292: U1 яг ижил мөр
+
+== Completeness ==
+
+== Validity ==
+
+== Consistency ==
+
+== Accuracy ==
+
+== Timeliness ==
+
+ДҮГНЭЛТ (нийт 296 мөр)
+Хэмжүүр         Зөрчилтэй мөр     Оноо
+Uniqueness                 10    96.6%
+Completeness                0   100.0%
+Validity                    0   100.0%
+Consistency                 0   100.0%
+Accuracy                    0   100.0%
+Timeliness                  0   100.0%
+
+k-anonymity (unit_id, job_title, education): ганц таарах (k=1) мөр — 0
