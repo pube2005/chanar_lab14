@@ -152,3 +152,50 @@ AI-д бизнесийн шаардлага болон спецификаций�
 - [Specification-based тест](tests_ai/test_validators_spec.py)
 - [Code-only үр дүн](results/pytest-ai-code-only.txt)
 - [Specification-based үр дүн](results/pytest-ai-spec.txt)
+
+## Ажил 3 — AI Self-healing UI Testing
+
+Playwright ашиглан UI шинэчлэлтийн дараах локаторын
+эвдрэлийг илрүүлж, AI-ийн тусламжтай засварлах
+туршилт хийсэн.
+
+### Туршилтын үр дүн
+
+| Локатор | V1 | V2 |
+|---|---|---|
+| ID locator | PASS | FAIL |
+| AI CSS locator | FAIL | PASS |
+| Semantic locator | PASS | PASS |
+
+- V1 baseline: 1 passed.
+- V2 baseline: 1 failed (TimeoutError).
+- V2 AI CSS: 1 passed.
+- V1 semantic: 1 passed.
+- V2 semantic: 1 passed.
+- V1 all: 2 passed, 1 failed.
+- V2 all: 2 passed, 1 failed.
+
+### Дүгнэлт
+
+UI-ийн ID болон CSS класс өөрчлөгдөхөд тэдгээрт
+тулгуурласан локаторууд эмзэг байна.
+
+getByRole семантик локатор хоёр хувилбарт амжилттай
+ажилласан.
+
+AI-ийн санал болгосон шийдлийг бодит Playwright
+туршилтаар баталгаажуулсан.
+
+HTML файлууд өөрчлөгдөөгүй.
+
+### Холбогдох файлууд
+
+- [AI prompt ба шинжилгээ](prompts/ajil3.md)
+- [Playwright тест](tests_pw/login.spec.ts)
+- [V1 baseline](results/playwright-v1-before.txt)
+- [V2 baseline](results/playwright-v2-before.txt)
+- [AI CSS result](results/playwright-v2-ai.txt)
+- [V1 semantic](results/playwright-v1-semantic.txt)
+- [V2 semantic](results/playwright-v2-semantic.txt)
+- [V1 all](results/playwright-v1-all.txt)
+- [V2 all](results/playwright-v2-all.txt)

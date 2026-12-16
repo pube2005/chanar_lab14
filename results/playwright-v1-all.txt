@@ -1,0 +1,37 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:11:5 › id локатор — demo-v1.html (340ms)
+  ✘  2 [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v1.html (10.2s)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:23:5 › semantic локатор — demo-v1.html (264ms)
+
+
+  1) [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v1.html ──────────────────────
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('form.auth-form button[type="submit"]')
+
+
+      17 | test(`AI CSS локатор — ${DEMO}`, async ({ page }) => {
+      18 |   await page.goto(pageUrl(DEMO));
+    > 19 |   await page.locator('form.auth-form button[type="submit"]').click();
+         |                                                              ^
+      20 | });
+      21 |
+      22 | // AI-ийн сонгосон хамгийн тохиромжтой семантик локатор
+        at /home/pvrew/lab14-ai-qa/tests_pw/login.spec.ts:19:62
+
+    Error Context: test-results/login-AI-CSS-локатор-—-demo-v1-html-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/login-AI-CSS-локатор-—-demo-v1-html-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/login-AI-CSS-локатор-—-demo-v1-html-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v1.html ───────────────────────
+  2 passed (12.3s)
