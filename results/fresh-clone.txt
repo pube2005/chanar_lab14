@@ -1,0 +1,218 @@
+=== Fresh clone verification ===
+91d4b9a6645ef7e33a8bd1c36d4e0228823ca5c0
+Python 3.12.3
+pytest 9.2.0
+v22.24.0
+10.9.9
+Version 1.62.1
+=== Python tests ===
+........................................................................ [ 75%]
+.......................                                                  [100%]
+95 passed in 0.05s
+=== Synthetic data ===
+Файл: users.csv
+Өгөгдлийн мөр: 20
+Нийт зөрчил: 0
+PASS: Өгөгдөл бүх шалгалтыг хангасан.
+Файл: users-bad.csv
+Өгөгдлийн мөр: 19
+DQ01: Мөрийн тоо 19, байх ёстой нь 20
+DQ02: Мөр 2, 3: bat.erdene@example.com давхардсан
+DQ03: Мөр 4: email=anna.example.com буруу форматтай
+DQ04: Мөр 5: age=200 мужаас гадуур
+DQ05: Мөр 6: country хоосон
+Нийт зөрчил: 5
+FAIL: Өгөгдлийн чанарын зөрчил илэрсэн.
+Файл: users-v2.csv
+Өгөгдлийн мөр: 20
+Нийт зөрчил: 0
+PASS: Өгөгдөл бүх шалгалтыг хангасан.
+=== Staff data quality ===
+
+== Uniqueness ==
+  Мөр 104: U1 яг ижил мөр
+  Мөр 117: U2 staff_id зөрчил
+  Мөр 144: U2 staff_id зөрчил
+  Мөр 165: U1 яг ижил мөр
+  Мөр 227: U1 яг ижил мөр
+  Мөр 238: U2 staff_id зөрчил
+  Мөр 241: U2 staff_id зөрчил
+  Мөр 242: U1 яг ижил мөр
+  Мөр 275: U1 яг ижил мөр
+  Мөр 292: U1 яг ижил мөр
+
+== Completeness ==
+  Мөр 29: C1 email хоосон
+  Мөр 53: C2 room орлуулагч утга
+  Мөр 56: C1 email хоосон
+  Мөр 66: C1 email хоосон
+  Мөр 69: C1 email хоосон
+  Мөр 85: C2 ext_phone орлуулагч утга
+  Мөр 91: C2 room орлуулагч утга
+  Мөр 94: C2 ext_phone орлуулагч утга
+  Мөр 95: C1 room хоосон
+  Мөр 105: C1 email хоосон
+  Мөр 141: C1 email хоосон
+  Мөр 143: C1 email хоосон
+  Мөр 152: C2 room орлуулагч утга
+  Мөр 160: C1 email хоосон
+  Мөр 199: C2 room орлуулагч утга
+  Мөр 219: C2 room орлуулагч утга
+  Мөр 233: C2 ext_phone орлуулагч утга
+  Мөр 259: C2 room орлуулагч утга
+
+== Validity ==
+  Мөр 20: V2 email буруу формат
+  Мөр 46: V5 hire_date буруу огноо
+  Мөр 58: V5 hire_date буруу огноо
+  Мөр 72: V2 email буруу формат
+  Мөр 97: V2 email буруу формат
+  Мөр 113: V2 email буруу формат
+  Мөр 125: V2 email буруу формат
+  Мөр 147: V5 hire_date буруу огноо
+  Мөр 151: V2 email буруу формат
+  Мөр 163: V2 email буруу формат
+  Мөр 243: V2 email буруу формат
+  Мөр 270: V2 email буруу формат
+  Мөр 274: V5 hire_date буруу огноо
+  Мөр 295: V5 hire_date буруу огноо
+
+== Consistency ==
+  Мөр 14: S1 firstname кирилл бус тэмдэгт
+  Мөр 38: S2 firstname илүүдэл зай
+  Мөр 55: S2 lastname илүүдэл зай
+  Мөр 74: S1 firstname кирилл бус тэмдэгт
+  Мөр 76: S4 education буруу ангилал
+  Мөр 99: S1 firstname кирилл бус тэмдэгт
+  Мөр 100: S2 firstname илүүдэл зай
+  Мөр 102: S2 lastname илүүдэл зай
+  Мөр 118: S1 firstname кирилл бус тэмдэгт
+  Мөр 122: S4 education буруу ангилал
+  Мөр 130: S4 education буруу ангилал
+  Мөр 172: S2 firstname илүүдэл зай
+  Мөр 182: S4 education буруу ангилал
+  Мөр 186: S1 lastname кирилл бус тэмдэгт
+  Мөр 218: S2 lastname илүүдэл зай
+  Мөр 225: S4 education буруу ангилал
+  Мөр 229: S4 education буруу ангилал
+  Мөр 262: S1 firstname кирилл бус тэмдэгт
+  Мөр 288: S2 lastname илүүдэл зай
+
+== Accuracy ==
+  Мөр 36: A2 unit_name лавлахтай зөрсөн
+  Мөр 121: A2 unit_name лавлахтай зөрсөн
+  Мөр 149: A2 unit_name лавлахтай зөрсөн
+  Мөр 194: A2 unit_name лавлахтай зөрсөн
+  Мөр 231: A2 unit_name лавлахтай зөрсөн
+
+== Timeliness ==
+  Мөр 16: T1 updated_at хуучирсан
+  Мөр 21: T1 updated_at хуучирсан
+  Мөр 30: T1 updated_at хуучирсан
+  Мөр 191: T1 updated_at хуучирсан
+  Мөр 192: T1 updated_at хуучирсан
+  Мөр 256: T1 updated_at хуучирсан
+  Мөр 261: T1 updated_at хуучирсан
+  Мөр 282: T1 updated_at хуучирсан
+
+ДҮГНЭЛТ (нийт 296 мөр)
+Хэмжүүр         Зөрчилтэй мөр     Оноо
+Uniqueness                 10    96.6%
+Completeness               18    93.9%
+Validity                   14    95.3%
+Consistency                19    93.6%
+Accuracy                    5    98.3%
+Timeliness                  8    97.3%
+
+k-anonymity (unit_id, job_title, education): ганц таарах (k=1) мөр — 61
+=== Playwright V1 ===
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:11:5 › id локатор — demo-v1.html (328ms)
+  ✘  2 [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v1.html (10.1s)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:23:5 › semantic локатор — demo-v1.html (196ms)
+
+
+  1) [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v1.html ──────────────────────
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('form.auth-form button[type="submit"]')
+
+
+      17 | test(`AI CSS локатор — ${DEMO}`, async ({ page }) => {
+      18 |   await page.goto(pageUrl(DEMO));
+    > 19 |   await page.locator('form.auth-form button[type="submit"]').click();
+         |                                                              ^
+      20 | });
+      21 |
+      22 | // AI-ийн сонгосон хамгийн тохиромжтой семантик локатор
+        at /home/pvrew/chanar_lab14_verify/tests_pw/login.spec.ts:19:62
+
+    Error Context: test-results/login-AI-CSS-локатор-—-demo-v1-html-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/login-AI-CSS-локатор-—-demo-v1-html-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/login-AI-CSS-локатор-—-demo-v1-html-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v1.html ───────────────────────
+  2 passed (11.8s)
+=== Playwright V2 ===
+
+Running 3 tests using 1 worker
+
+  ✘  1 [chromium] › tests_pw/login.spec.ts:11:5 › id локатор — demo-v2.html (10.2s)
+  ✓  2 [chromium] › tests_pw/login.spec.ts:17:5 › AI CSS локатор — demo-v2.html (177ms)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:23:5 › semantic локатор — demo-v2.html (135ms)
+
+
+  1) [chromium] › tests_pw/login.spec.ts:11:5 › id локатор — demo-v2.html ──────────────────────────
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('#loginBtn')
+
+
+      11 | test(`id локатор — ${DEMO}`, async ({ page }) => {
+      12 |   await page.goto(pageUrl(DEMO));
+    > 13 |   await page.locator('#loginBtn').click();
+         |                                   ^
+      14 | });
+      15 |
+      16 | // AI-ийн санал болгосон CSS локатор (B хувилбар)
+        at /home/pvrew/chanar_lab14_verify/tests_pw/login.spec.ts:13:35
+
+    Error Context: test-results/login-id-локатор-—-demo-v2-html-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/login-id-локатор-—-demo-v2-html-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/login-id-локатор-—-demo-v2-html-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests_pw/login.spec.ts:11:5 › id локатор — demo-v2.html ───────────────────────────
+  2 passed (11.3s)
+=== Semantic V1 ===
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:23:5 › semantic локатор — demo-v1.html (217ms)
+
+  1 passed (606ms)
+=== Semantic V2 ===
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:23:5 › semantic локатор — demo-v2.html (173ms)
+
+  1 passed (571ms)
+=== Git status ===
